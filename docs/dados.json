@@ -177,17 +177,17 @@
         }
       ],
       "total_extras": 1075,
-      "arrecadado": 1000,
+      "arrecadado": 1250,
       "total_despesas": 2459.51,
-      "resultado": -1459.51,
+      "resultado": -1209.51,
       "taxa": 250,
       "previsto": 1750
     },
     {
       "mes": 12,
       "nome": "Dezembro",
-      "agua": null,
-      "luz": null,
+      "agua": 1413.58,
+      "luz": 111.31,
       "extras": [
         {
           "nome": "Manutenção — Portão novo - parcela 1/10",
@@ -195,233 +195,218 @@
         }
       ],
       "total_extras": 107.5,
-      "arrecadado": 0,
-      "total_despesas": 107.5,
-      "resultado": -107.5,
+      "arrecadado": 250,
+      "total_despesas": 1632.39,
+      "resultado": -1382.39,
       "taxa": 250,
       "previsto": 1750
     }
   ],
-  "atualizado_em": "13/11/2026",
+  "atualizado_em": "05/12/2026",
   "privacidade": "Este arquivo contém valores agregados do condomínio e os dados Pix autorizados do favorecido, incluindo sua chave de e-mail. Não inclui CPF, telefones ou débitos individuais dos moradores.",
   "fonte": "Planilha de administração: Taxas, Despesas Mensais e Lançamentos de 2026; inclui desentupimento de R$ 680,00 em setembro confirmado pela administração.",
   "resumo_anual": {
-    "arrecadado": 15900,
-    "despesas": 18593.85,
-    "saldo": -1843.85,
-    "resultado": -2693.85,
+    "arrecadado": 16400,
+    "despesas": 20118.74,
+    "saldo": -2868.74,
+    "resultado": -3718.74,
     "saldo_inicial": 850
   },
   "projecao": {
-    "data_base": "13/11/2026",
+    "data_base": "05/12/2026",
     "unidades": 7,
     "taxa": 250,
-    "percentual_arrecadacao": 0.9271137026239067,
-    "saldo_inicial": -1736.3499999999997,
-    "recebido_base": 15900,
+    "percentual_arrecadacao": 0.956268221574344,
+    "saldo_inicial": -2868.74,
+    "recebido_base": 16400,
     "previsto_base": 17150,
     "categorias": [
       {
         "nome": "Água",
-        "valor": 1425.7763636363636
+        "valor": 1424.76
       },
       {
         "nome": "Energia elétrica",
-        "valor": 26.164545454545454
+        "valor": 33.26
       },
       {
         "nome": "Limpeza",
-        "valor": 69.0909090909091
+        "valor": 63.333333333333336
       }
     ],
     "meses": [
       {
-        "ano": 2026,
-        "mes": 12,
-        "receita": 1622.4489795918366,
-        "base": 1521.0318181818182,
-        "programadas": [
-          {
-            "nome": "Portão novo - parcela 1/10",
-            "valor": 107.5
-          }
-        ],
-        "despesas": 1628.5318181818182,
-        "resultado": -6.08283858998152,
-        "saldo": -1742.4328385899812
-      },
-      {
         "ano": 2027,
         "mes": 1,
-        "receita": 1622.4489795918366,
-        "base": 1521.0318181818182,
+        "receita": 1673.469387755102,
+        "base": 1521.3533333333332,
         "programadas": [
           {
             "nome": "Portão novo - parcela 2/10",
             "valor": 107.5
           }
         ],
-        "despesas": 1628.5318181818182,
-        "resultado": -6.08283858998152,
-        "saldo": -1748.5156771799627
+        "despesas": 1628.8533333333332,
+        "resultado": 44.616054421768695,
+        "saldo": -2824.123945578231
       },
       {
         "ano": 2027,
         "mes": 2,
-        "receita": 1622.4489795918366,
-        "base": 1521.0318181818182,
+        "receita": 1673.469387755102,
+        "base": 1521.3533333333332,
         "programadas": [
           {
             "nome": "Portão novo - parcela 3/10",
             "valor": 107.5
           }
         ],
-        "despesas": 1628.5318181818182,
-        "resultado": -6.08283858998152,
-        "saldo": -1754.5985157699442
+        "despesas": 1628.8533333333332,
+        "resultado": 44.616054421768695,
+        "saldo": -2779.5078911564624
       },
       {
         "ano": 2027,
         "mes": 3,
-        "receita": 1622.4489795918366,
-        "base": 1521.0318181818182,
+        "receita": 1673.469387755102,
+        "base": 1521.3533333333332,
         "programadas": [
           {
             "nome": "Portão novo - parcela 4/10",
             "valor": 107.5
           }
         ],
-        "despesas": 1628.5318181818182,
-        "resultado": -6.08283858998152,
-        "saldo": -1760.6813543599258
+        "despesas": 1628.8533333333332,
+        "resultado": 44.616054421768695,
+        "saldo": -2734.8918367346937
       },
       {
         "ano": 2027,
         "mes": 4,
-        "receita": 1622.4489795918366,
-        "base": 1521.0318181818182,
+        "receita": 1673.469387755102,
+        "base": 1521.3533333333332,
         "programadas": [
           {
             "nome": "Portão novo - parcela 5/10",
             "valor": 107.5
           }
         ],
-        "despesas": 1628.5318181818182,
-        "resultado": -6.08283858998152,
-        "saldo": -1766.7641929499073
+        "despesas": 1628.8533333333332,
+        "resultado": 44.616054421768695,
+        "saldo": -2690.275782312925
       },
       {
         "ano": 2027,
         "mes": 5,
-        "receita": 1622.4489795918366,
-        "base": 1521.0318181818182,
+        "receita": 1673.469387755102,
+        "base": 1521.3533333333332,
         "programadas": [
           {
             "nome": "Portão novo - parcela 6/10",
             "valor": 107.5
           }
         ],
-        "despesas": 1628.5318181818182,
-        "resultado": -6.08283858998152,
-        "saldo": -1772.8470315398888
+        "despesas": 1628.8533333333332,
+        "resultado": 44.616054421768695,
+        "saldo": -2645.6597278911563
       },
       {
         "ano": 2027,
         "mes": 6,
-        "receita": 1622.4489795918366,
-        "base": 1521.0318181818182,
+        "receita": 1673.469387755102,
+        "base": 1521.3533333333332,
         "programadas": [
           {
             "nome": "Portão novo - parcela 7/10",
             "valor": 107.5
           }
         ],
-        "despesas": 1628.5318181818182,
-        "resultado": -6.08283858998152,
-        "saldo": -1778.9298701298703
+        "despesas": 1628.8533333333332,
+        "resultado": 44.616054421768695,
+        "saldo": -2601.0436734693876
       },
       {
         "ano": 2027,
         "mes": 7,
-        "receita": 1622.4489795918366,
-        "base": 1521.0318181818182,
+        "receita": 1673.469387755102,
+        "base": 1521.3533333333332,
         "programadas": [
           {
             "nome": "Portão novo - parcela 8/10",
             "valor": 107.5
           }
         ],
-        "despesas": 1628.5318181818182,
-        "resultado": -6.08283858998152,
-        "saldo": -1785.0127087198518
+        "despesas": 1628.8533333333332,
+        "resultado": 44.616054421768695,
+        "saldo": -2556.427619047619
       },
       {
         "ano": 2027,
         "mes": 8,
-        "receita": 1622.4489795918366,
-        "base": 1521.0318181818182,
+        "receita": 1673.469387755102,
+        "base": 1521.3533333333332,
         "programadas": [
           {
             "nome": "Portão novo - parcela 9/10",
             "valor": 107.5
           }
         ],
-        "despesas": 1628.5318181818182,
-        "resultado": -6.08283858998152,
-        "saldo": -1791.0955473098334
+        "despesas": 1628.8533333333332,
+        "resultado": 44.616054421768695,
+        "saldo": -2511.81156462585
       },
       {
         "ano": 2027,
         "mes": 9,
-        "receita": 1622.4489795918366,
-        "base": 1521.0318181818182,
+        "receita": 1673.469387755102,
+        "base": 1521.3533333333332,
         "programadas": [
           {
             "nome": "Portão novo - parcela 10/10",
             "valor": 107.5
           }
         ],
-        "despesas": 1628.5318181818182,
-        "resultado": -6.08283858998152,
-        "saldo": -1797.1783858998149
+        "despesas": 1628.8533333333332,
+        "resultado": 44.616054421768695,
+        "saldo": -2467.1955102040815
       },
       {
         "ano": 2027,
         "mes": 10,
-        "receita": 1622.4489795918366,
-        "base": 1521.0318181818182,
+        "receita": 1673.469387755102,
+        "base": 1521.3533333333332,
         "programadas": [],
-        "despesas": 1521.0318181818182,
-        "resultado": 101.41716141001848,
-        "saldo": -1695.7612244897964
+        "despesas": 1521.3533333333332,
+        "resultado": 152.1160544217687,
+        "saldo": -2315.079455782313
       },
       {
         "ano": 2027,
         "mes": 11,
-        "receita": 1622.4489795918366,
-        "base": 1521.0318181818182,
+        "receita": 1673.469387755102,
+        "base": 1521.3533333333332,
         "programadas": [],
-        "despesas": 1521.0318181818182,
-        "resultado": 101.41716141001848,
-        "saldo": -1594.344063079778
+        "despesas": 1521.3533333333332,
+        "resultado": 152.1160544217687,
+        "saldo": -2162.963401360544
       },
       {
         "ano": 2027,
         "mes": 12,
-        "receita": 1622.4489795918366,
-        "base": 1521.0318181818182,
+        "receita": 1673.469387755102,
+        "base": 1521.3533333333332,
         "programadas": [],
-        "despesas": 1521.0318181818182,
-        "resultado": 101.41716141001848,
-        "saldo": -1492.9269016697594
+        "despesas": 1521.3533333333332,
+        "resultado": 152.1160544217687,
+        "saldo": -2010.8473469387754
       }
     ]
   },
   "saldo_inicial": 850,
   "fundo_portao": {
     "meta": 2156,
-    "arrecadado": 951,
-    "falta": 1205,
+    "arrecadado": 1336,
+    "falta": 820,
     "cota": 308,
     "custo": 2150
   },
